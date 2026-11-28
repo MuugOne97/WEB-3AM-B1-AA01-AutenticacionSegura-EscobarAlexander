@@ -1,0 +1,7 @@
+@model RegistroForm
+<section><h1>Registrar cuenta</h1><p class="subtitulo">Crea tu cuenta para comenzar.</p><form asp-action="Registro" method="post"><div asp-validation-summary="All"></div>
+<label asp-for="Nombre">Nombre</label><input asp-for="Nombre">
+<label asp-for="Correo">Correo</label><input asp-for="Correo">
+<label asp-for="Clave">Clave</label><input asp-for="Clave">
+<label asp-for="Confirmar">Confirmar</label><input asp-for="Confirmar">
+<button>Continuar</button></form></section>

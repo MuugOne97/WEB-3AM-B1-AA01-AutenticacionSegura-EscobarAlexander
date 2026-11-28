@@ -1,0 +1,6 @@
+@model LoginForm
+<section><h1>Iniciar sesión</h1><p class="subtitulo">Accede a tu cuenta de forma segura.</p><form asp-action="Login" method="post"><div asp-validation-summary="All"></div>
+<label asp-for="Correo">Correo</label><input asp-for="Correo">
+<label asp-for="Clave">Clave</label><input asp-for="Clave">
+<div class="recordar"><input asp-for="Recordarme"><label asp-for="Recordarme">Recordarme</label></div>
+<button>Continuar</button></form><p><a asp-action="Recuperar">Olvidé mi contraseña</a></p><p><a asp-action="Registro">Registrarse</a></p></section>

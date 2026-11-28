@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Taller mecánico</title>
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body>
+
+    <header>
+        <strong>Taller mecánico | AA01</strong>
+
+        <nav>
+            @if (User.Identity?.IsAuthenticated == true)
+            {
+                <a asp-controller="Cuenta" asp-action="Perfil">
+                    Perfil
+                </a>
+
+                @if (User.IsInRole("Administrador"))
+                {
+                    <a asp-controller="Admin" asp-action="Index">
+                        Usuarios
+                    </a>
+                }
+
+                <form asp-controller="Cuenta" asp-action="Salir" method="post">
+                    <button>Salir</button>
+                </form>
+            }
+            else
+            {
+                <a asp-controller="Cuenta" asp-action="Login">
+                    Ingresar
+                </a>
+
+                <a asp-controller="Cuenta" asp-action="Registro">
+                    Registro
+                </a>
+            }
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+</body>
+</html>

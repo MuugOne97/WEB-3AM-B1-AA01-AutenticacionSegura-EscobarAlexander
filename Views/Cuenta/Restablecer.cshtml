@@ -1,0 +1,7 @@
+@model NuevaClaveForm
+<section><h1>Nueva contraseña</h1><p class="subtitulo">Establece una nueva contraseña para tu cuenta.</p><form asp-action="Restablecer" method="post"><div asp-validation-summary="All"></div>
+<input asp-for="Correo" type="hidden">
+<input asp-for="Token" type="hidden">
+<label asp-for="Clave">Clave</label><input asp-for="Clave">
+<label asp-for="Confirmar">Confirmar</label><input asp-for="Confirmar">
+<button>Continuar</button></form></section>

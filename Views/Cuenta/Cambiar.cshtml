@@ -1,0 +1,6 @@
+@model CambioForm
+<section><h1>Cambiar contraseña</h1><p class="subtitulo">Protege tu cuenta con una contraseña segura.</p><form asp-action="Cambiar" method="post"><div asp-validation-summary="All"></div>
+<label asp-for="Actual">Actual</label><input asp-for="Actual">
+<label asp-for="Clave">Clave</label><input asp-for="Clave">
+<label asp-for="Confirmar">Confirmar</label><input asp-for="Confirmar">
+<button>Continuar</button></form></section>

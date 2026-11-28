@@ -1,0 +1,19 @@
+@model CorreoForm
+<section>
+    <h1>Recuperar contraseña</h1><p class="subtitulo">Solicita un enlace para restablecer tu contraseña.</p>
+
+    <form asp-action="Recuperar" method="post">
+        <div asp-validation-summary="All"></div>
+
+        <label asp-for="Correo">Correo</label>
+        <input asp-for="Correo" type="email" autocomplete="email" />
+        <span asp-validation-for="Correo"></span>
+
+        <button type="submit">Enviar enlace</button>
+    </form>
+
+    @if (ViewBag.Mensaje != null)
+    {
+        <p class="mensaje">@ViewBag.Mensaje</p>
+    }
+</section>

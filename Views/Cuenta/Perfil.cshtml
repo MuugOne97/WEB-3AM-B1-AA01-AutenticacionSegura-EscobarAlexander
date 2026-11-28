@@ -1,0 +1,2 @@
+@model Usuario
+<section><h1>Mi perfil</h1><p class="subtitulo">Consulta la información y seguridad de tu cuenta.</p><p>Nombre: @Model.Nombre</p><p>Correo: @Model.Email</p><p>Rol: @(User.IsInRole("Administrador") ? "Administrador" : "Cliente")</p><a asp-action="Cambiar">Cambiar contraseña</a></section>
